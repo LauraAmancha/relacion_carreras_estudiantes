@@ -1,4 +1,4 @@
-# 🎓 Proyecto UniversidadDB - CRUD Profesional
+# 🎓 Proyecto UniversidadDB - CRUD 
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-red)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
